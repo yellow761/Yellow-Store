@@ -6,7 +6,7 @@
       "developer": "Mozilla Corporation",
       "description": "Быстрый, конфиденциальный и безопасный веб-браузер для вашего компьютера.",
       "category": "Браузеры",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/250px-Firefox_logo%2C_2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/250px-Firefox_logo%2C_2019.svg.png",
       "location": {
         "x": 7,
         "y": 50
@@ -44,7 +44,7 @@
       "developer": "Microsoft",
       "description": "Современный веб-браузер, оптимизированный для Windows.",
       "category": "Браузеры",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/120px-Microsoft_Edge_logo_%282019%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/120px-Microsoft_Edge_logo_%282019%29.svg.png",
       "location": {
         "x": 7,
         "y": 150
@@ -82,7 +82,7 @@
       "developer": "Microsoft",
       "description": "Полнофункциональная среда разработки для создания приложений.",
       "category": "Разработка",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Visual_Studio_Icon_2026.svg/120px-Visual_Studio_Icon_2026.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Visual_Studio_Icon_2026.svg/120px-Visual_Studio_Icon_2026.svg.png",
       "location": {
         "x": 7,
         "y": 250
@@ -101,7 +101,7 @@
       "developer": "Telegram",
       "description": "Быстрый и безопасный мессенджер для обмена сообщениями.",
       "category": "Мессенджеры",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/250px-Telegram_2019_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/250px-Telegram_2019_Logo.svg.png",
       "location": {
         "x": 7,
         "y": 300
@@ -120,7 +120,7 @@
       "developer": "Meta",
       "description": "Приложение для текстовой и голосовой связи по всему миру.",
       "category": "Мессенджеры",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/WhatsApp_Logo_green.svg/250px-WhatsApp_Logo_green.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/WhatsApp_Logo_green.svg/250px-WhatsApp_Logo_green.svg.png",
       "location": {
         "x": 7,
         "y": 350
@@ -139,7 +139,7 @@
       "developer": "Bandicam Company",
       "description": "Программа для записи экрана и игрового процесса.",
       "category": "Утилиты",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bandicam-logo-vectorial.svg/60px-Bandicam-logo-vectorial.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Bandicam-logo-vectorial.svg/60px-Bandicam-logo-vectorial.svg.png",
       "location": {
         "x": 213,
         "y": 50
@@ -158,7 +158,7 @@
       "developer": "Blender Foundation",
       "description": "Мощный инструмент для создания трехмерной графики и анимации.",
       "category": "Графика",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Blender_Logo.svg/250px-Blender_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Blender_Logo.svg/250px-Blender_Logo.svg.png",
       "location": {
         "x": 213,
         "y": 100
@@ -196,7 +196,7 @@
       "developer": "Python Software Foundation",
       "description": "Интерпретатор языка программирования Python.",
       "category": "Разработка",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/250px-Python-logo-notext.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/250px-Python-logo-notext.svg.png",
       "location": {
         "x": 213,
         "y": 250
@@ -215,7 +215,7 @@
       "developer": "win.rar GmbH",
       "description": "Популярный архиватор файлов для Windows.",
       "category": "Утилиты",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/74/WinRAR_Logo_and_Wordmark.png/250px-WinRAR_Logo_and_Wordmark.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/7/74/WinRAR_Logo_and_Wordmark.png/250px-WinRAR_Logo_and_Wordmark.png",
       "location": {
         "x": 213,
         "y": 300
@@ -234,7 +234,7 @@
       "developer": "Pavlov, Igor Viktorovich",
       "description": "Файловый архиватор с высокой степенью сжатия.",
       "category": "Утилиты",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/7ziplogo.svg/250px-7ziplogo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/7ziplogo.svg/250px-7ziplogo.svg.png",
       "location": {
         "x": 213,
         "y": 350
@@ -253,7 +253,7 @@
       "developer": "Don Ho",
       "description": "Текстовый редактор с поддержкой подсветки синтаксиса.",
       "category": "Разработка",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Notepad%2B%2B_Logo.svg/250px-Notepad%2B%2B_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Notepad%2B%2B_Logo.svg/250px-Notepad%2B%2B_Logo.svg.png",
       "location": {
         "x": 419,
         "y": 50
@@ -272,7 +272,7 @@
       "developer": "Rockstar Games",
       "description": "Фирменный лаунчер игр от Rockstar Games.",
       "category": "Игры",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Rockstar_Games_Logo.svg/250px-Rockstar_Games_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Rockstar_Games_Logo.svg/250px-Rockstar_Games_Logo.svg.png",
       "location": {
         "x": 419,
         "y": 100
@@ -367,7 +367,7 @@
       "developer": "VideoLAN",
       "description": "Универсальный медиаплеер, воспроизводящий почти любые видео и аудио форматы без установки кодеков.",
       "category": "Мультимедиа",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/VLC_Icon.svg/120px-VLC_Icon.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/VLC_Icon.svg/120px-VLC_Icon.svg.png",
       "downloadUrl": "https://mirror.accum.se/mirror/videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
       "filename": "vlc_setup.exe",
       "copyright": "Все права принадлежат VideoLAN project. Официальный сайт: https://www.videolan.org"
@@ -378,7 +378,7 @@
       "developer": "hiyohiyo",
       "description": "Утилита для мониторинга состояния жестких дисков и SSD (температура, S.M.A.R.T., износ).",
       "category": "Утилиты",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B_CrystalDiskInfo.png?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B_CrystalDiskInfo.png",
       "downloadUrl": "https://sourceforge.net/projects/crystaldiskinfo/files/latest/download",
       "filename": "CrystalDiskInfo_setup.exe",
       "copyright": "Все права принадлежат hiyohiyo. Официальный сайт: https://crystalmark.info"
@@ -411,7 +411,7 @@
       "developer": "The Document Foundation",
       "description": "Мощный и бесплатный офисный пакет с открытым исходным кодом (тексты, таблицы, презентации).",
       "category": "Офис",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/LibreOffice_Logo_Flat.svg/250px-LibreOffice_Logo_Flat.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/LibreOffice_Logo_Flat.svg/250px-LibreOffice_Logo_Flat.svg.png",
       "downloadUrl": "https://download.documentfoundation.org/libreoffice/stable/26.8.2/win/x86_64/LibreOffice_26.8.2_Win_x86-64.msi",
       "filename": "LibreOffice_setup.msi",
       "copyright": "Все права принадлежат The Document Foundation. Официальный сайт: https://www.libreoffice.org"
@@ -422,7 +422,7 @@
       "developer": "Valve Corporation",
       "description": "Крупнейшая цифровая платформа для покупки, загрузки и обсуждения компьютерных игр.",
       "category": "Игры",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Steam_icon_logo.svg/960px-Steam_icon_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20220611141426",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Steam_icon_logo.svg/960px-Steam_icon_logo.svg.png",
       "downloadUrl": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
       "filename": "SteamSetup.exe",
       "copyright": "Все права принадлежат Valve Corporation. Официальный сайт: https://store.steampowered.com"
@@ -455,7 +455,7 @@
       "developer": "Discord Inc.",
       "description": "Универсальный мессенджер для геймеров и сообществ с поддержкой голосовой, видео- и текстовой связи.",
       "category": "Мессенджеры",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/98/Discord_logo.svg/250px-Discord_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/9/98/Discord_logo.svg/250px-Discord_logo.svg.png",
       "downloadUrl": "https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=win&arch=x64",
       "filename": "DiscordSetup.exe",
       "copyright": "Все права принадлежат Discord Inc. Официальный сайт: https://discord.com"
@@ -466,7 +466,7 @@
       "developer": "The qBittorrent Project",
       "description": "Легкий, быстрый и безопасный торрент-клиент с открытым исходным кодом и без встроенной рекламы.",
       "category": "Утилиты",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/New_qBittorrent_Logo.svg/120px-New_qBittorrent_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/New_qBittorrent_Logo.svg/120px-New_qBittorrent_Logo.svg.png",
       "downloadUrl": "https://sourceforge.net/projects/qbittorrent/files/latest/download",
       "filename": "qbittorrent_setup.exe",
       "copyright": "Все права принадлежат сообществу разработчиков qBittorrent. Официальный сайт: https://qbittorrent.org"
@@ -499,7 +499,7 @@
       "developer": "Google LLC",
       "description": "Популярный, быстрый и безопасный веб-браузер в мире с поддержкой синхронизации и тысяч расширений.",
       "category": "Браузеры",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png",
       "downloadUrl": "https://dl.google.com/chrome/install/latest/chrome_installer.exe",
       "filename": "chrome_installer.exe",
       "copyright": "Все права принадлежат Google LLC. Официальный сайт: https://google.com"
@@ -510,7 +510,7 @@
       "developer": "Brave Software",
       "description": "Браузер с открытым исходным кодом, встроенной блокировкой рекламы и трекеров.",
       "category": "Браузеры",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Brave_lion_icon.svg/120px-Brave_lion_icon.svg.png",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Brave_lion_icon.svg/120px-Brave_lion_icon.svg.png",
       "downloadUrl": "https://laptop-updates.brave.com/latest/winx64",
       "filename": "brave_installer.exe",
       "copyright": "Все права принадлежат Brave Software. Официальный сайт: https://brave.com"
@@ -521,7 +521,7 @@
       "developer": "The GIMP Team",
       "description": "Мощный бесплатный растровый графический редактор с открытым исходным кодом.",
       "category": "Графика",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/The_GIMP_icon_-_gnome.svg/120px-The_GIMP_icon_-_gnome.svg.png",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/The_GIMP_icon_-_gnome.svg/120px-The_GIMP_icon_-_gnome.svg.png",
       "downloadUrl": "https://download.gimp.org/gimp/v3.0/windows/gimp-3.0.0-setup.exe",
       "filename": "gimp_installer.exe",
       "copyright": "Все права принадлежат The GIMP Team. Официальный сайт: https://www.gimp.org"
@@ -532,7 +532,7 @@
       "developer": "Audacity Team",
       "description": "Бесплатный многодорожечный аудиоредактор и рекордер с открытым исходным кодом.",
       "category": "Мультимедиа",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Audacity_4_Logo.svg/250px-Audacity_4_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Audacity_4_Logo.svg/250px-Audacity_4_Logo.svg.png",
       "downloadUrl": "https://github.com/audacity/audacity/releases/download/Audacity-3.7.3/audacity-win-3.7.3-64bit.exe",
       "filename": "audacity_installer.exe",
       "copyright": "Все права принадлежат Audacity Team. Официальный сайт: https://www.audacityteam.org"
@@ -543,7 +543,7 @@
       "developer": "The Tor Project",
       "description": "Браузер для анонимного доступа в интернет через сеть Tor.",
       "category": "Безопасность, Браузеры",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Tor_Browser_icon_%28New%29.png/120px-Tor_Browser_icon_%28New%29.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Tor_Browser_icon_%28New%29.png/120px-Tor_Browser_icon_%28New%29.png",
       "downloadUrl": "https://dist.torproject.org/torbrowser/16.0/tor-browser-windows-x86_64-portable-16.0.exe",
       "filename": "torbrowser_installer.exe",
       "copyright": "Все права принадлежат The Tor Project. Официальный сайт: https://www.torproject.org"
@@ -554,7 +554,7 @@
       "developer": "OpenJS Foundation",
       "description": "Среда выполнения JavaScript на стороне сервера с открытым кодом.",
       "category": "Разработка",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/250px-Node.js_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/250px-Node.js_logo.svg.png",
       "downloadUrl": "https://nodejs.org/dist/v26.13.0/node-v26.13.0-x64.msi",
       "filename": "nodejs_installer.msi",
       "copyright": "Все права принадлежат OpenJS Foundation. Официальный сайт: https://nodejs.org"
@@ -565,7 +565,7 @@
       "developer": "Simon Tatham",
       "description": "Классический SSH/Telnet-клиент для Windows с открытым исходным кодом.",
       "category": "Системные",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/PuTTY_Icon_upstream.svg/120px-PuTTY_Icon_upstream.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/PuTTY_Icon_upstream.svg/120px-PuTTY_Icon_upstream.svg.png",
       "downloadUrl": "https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.85-installer.msi",
       "filename": "putty_installer.msi",
       "copyright": "Все права принадлежат Simon Tatham. Официальный сайт: https://www.putty.org"
@@ -576,7 +576,7 @@
       "developer": "Spotify AB",
       "description": "Популярный стриминговый сервис музыки и подкастов.",
       "category": "Мультимедиа",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Spotify_logo_without_text.svg/120px-Spotify_logo_without_text.svg.png",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Spotify_logo_without_text.svg/120px-Spotify_logo_without_text.svg.png",
       "downloadUrl": "https://download.scdn.co/SpotifySetup.exe",
       "filename": "spotify_installer.exe",
       "copyright": "Все права принадлежат Spotify AB. Официальный сайт: https://www.spotify.com"
@@ -598,7 +598,7 @@
       "developer": "ByteDance",
       "description": "Популярный и простой в освоении видеоредактор с большим количеством эффектов, переходов и умных функций на базе ИИ.",
       "category": "Мультимедиа",
-      "iconUrl": "https://en.wikipedia.org/wiki/File:Capcut-logo.svg",
+      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/Capcut-logo.svg",
       "downloadUrl": "https://www.capcut.com/download-guidance?__download_from__=download_pc2&__position__=top",
       "filename": "capcut_installer.exe",
       "copyright": "Все права принадлежат ByteDance. Официальный сайт: https://capcut.com"
@@ -609,7 +609,7 @@
       "developer": "Figma, Inc.",
       "description": "Профессиональный инструмент для UI/UX-дизайнеров и проектирования интерфейсов с возможностью совместной работы в реальном времени.",
       "category": "Графика",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Figma-logo.svg/120px-Figma-logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Figma-logo.svg/120px-Figma-logo.svg.png",
       "downloadUrl": "https://www.figma.com/download/desktop/win",
       "filename": "Figma-setup.exe",
       "copyright": "Все права принадлежат Figma, Inc. Официальный сайт: https://figma.com"
@@ -620,7 +620,7 @@
       "developer": "Dominik Reichl",
       "description": "Классический, легкий и бесплатный менеджер паролей с открытым исходным кодом, хранящий базу данных исключительно локально в зашифрованном виде.",
       "category": "Безопасность",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/KeePass_Logo_%282016%29.svg/250px-KeePass_Logo_%282016%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/KeePass_Logo_%282016%29.svg/250px-KeePass_Logo_%282016%29.svg.png",
       "downloadUrl": "https://sourceforge.net/projects/keepass/files/latest/download",
       "filename": "KeePass_setup.exe",
       "copyright": "Все права принадлежат Dominik Reichl. Официальный сайт: https://keepass.info"
@@ -631,7 +631,7 @@
       "developer": "geek Software GmbH",
       "description": "Бесплатный и всеобъемлющий набор инструментов для работы с PDF: сжатие, объединение, конвертация, распознавание текста (OCR) и редактирование страниц.",
       "category": "Офис",
-      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/PDF24_Creator_application_logo_256x256.png/250px-PDF24_Creator_application_logo_256x256.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/PDF24_Creator_application_logo_256x256.png/250px-PDF24_Creator_application_logo_256x256.png",
       "downloadUrl": "https://download.pdf24.org/pdf24-creator-11.33.0-x64.exe",
       "filename": "pdf24_setup.exe",
       "copyright": "Все права принадлежат geek Software GmbH. Официальный сайт: https://pdf24.org"
@@ -642,7 +642,7 @@
       "developer": "Microsoft",
       "description": "Набор системных утилит от Microsoft для продвинутых пользователей Windows, включающий умное управление окнами FancyZones, пипетку цвета и быстрое переименование файлов.",
       "category": "Утилиты",
-      "iconUrl": "https://en.wikipedia.org/wiki/File:2020_PowerToys_Icon.svg",
+      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/2020_PowerToys_Icon.svg",
       "downloadUrl": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysUserSetup-0.102.3101.0-x64.exe",
       "filename": "PowerToysSetup.exe",
       "copyright": "Все права принадлежат Microsoft. Официальный сайт: https://microsoft.com"
@@ -653,7 +653,7 @@
       "developer": "Epic Games, Inc.",
       "description": "Цифровая игровая платформа, известная регулярными бесплатными раздачами игр и являющаяся домом для Fortnite и Unreal Engine.",
       "category": "Игры",
-      "iconUrl": "https://en.wikipedia.org/wiki/File:Epic_Games_Store_logo_2023_vertical_black.svg",
+      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/Epic_Games_Store_logo_2023_vertical_black.svg",
       "downloadUrl": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.exe",
       "filename": "EpicGamesLauncherInstaller.exe",
       "copyright": "Все права принадлежат Epic Games, Inc. Официальный сайт: https://epicgames.com"
@@ -664,7 +664,7 @@
       "developer": "Software Freedom Conservancy",
       "description": "Распределенная система управления версиями для отслеживания изменений в исходном коде при разработке программного обеспечения.",
       "category": "Разработка",
-      "iconUrl": "https://en.wikipedia.org/wiki/File:Git-logo-2012.svg",
+      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/Git-logo-2012.svg",
       "downloadUrl": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/Git-2.56.1-64-bit.exe",
       "filename": "git_installer.exe",
       "copyright": "Все права принадлежат Software Freedom Conservancy. Официальный сайт: https://git-scm.com/"
@@ -675,7 +675,7 @@
       "developer": "Bitwarden Inc.",
       "description": "Надежный и бесплатный кроссплатформенный менеджер паролей с открытым исходным кодом и облачной синхронизацией.",
       "category": "Безопасность",
-      "iconUrl": "https://en.wikipedia.org/wiki/File:Bitwarden_logo.svg",
+      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/Bitwarden_logo.svg",
       "downloadUrl": "https://bitwarden.com/download/?app=desktop&platform=windows&variant=exe",
       "filename": "Bitwarden-Installer.exe",
       "copyright": "Все права принадлежат Bitwarden Inc. Официальный сайт: https://bitwarden.com/"
@@ -686,7 +686,7 @@
       "developer": "ShareX Team",
       "description": "Бесплатный инструмент с открытым исходным кодом для создания скриншотов, записи экрана и быстрой загрузки файлов.",
       "category": "Утилиты",
-      "iconUrl": "https://en.wikipedia.org/wiki/File:ShareX_Logo.png",
+      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/ShareX_Logo.png",
       "downloadUrl": "https://github.com/ShareX/ShareX/releases/download/v22.4.0/ShareX-22.4.0-setup-x64.exe",
       "filename": "ShareX-setup.exe",
       "copyright": "Все права принадлежат ShareX Team. Официальный сайт: https://getsharex.com/"
@@ -697,7 +697,7 @@
       "developer": "Notion Labs, Inc.",
       "description": "Универсальное рабочее пространство для заметок, ведения баз знаний, управления проектами и совместной работы.",
       "category": "Офис",
-      "iconUrl": "https://en.wikipedia.org/wiki/File:Notion-logo.svg",
+      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/Notion-logo.svg",
       "downloadUrl": "https://www.notion.com/desktop/windows/download",
       "filename": "NotionSetup.exe",
       "copyright": "Все права принадлежат Notion Labs, Inc. Официальный сайт: https://www.notion.so/"
@@ -708,7 +708,7 @@
       "developer": "KDE",
       "description": "Профессиональная бесплатная программа для цифрового рисования, создания иллюстраций и 2D-анимации с открытым исходным кодом.",
       "category": "Графика",
-      "iconUrl": "https://en.wikipedia.org/wiki/File:Calligrakrita-base.svg",
+      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/Calligrakrita-base.svg",
       "downloadUrl": "https://download.kde.org/stable/krita/5.3.4.1/krita-x64-5.3.4.1-setup.exe",
       "filename": "krita_setup.exe",
       "copyright": "Все права принадлежат KDE. Официальный сайт: https://krita.org/"
@@ -719,7 +719,7 @@
       "developer": "WinDirStat Team",
       "description": "Бесплатная утилита с открытым исходным кодом для наглядного анализа использования дискового пространства и очистки места.",
       "category": "Системные",
-      "iconUrl": "https://en.wikipedia.org/wiki/File:WinDirStat_Logo_color.svg",
+      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/WinDirStat_Logo_color.svg",
       "downloadUrl": "https://github.com/windirstat/windirstat/releases/latest/download/WinDirStat-x64.msi",
       "filename": "WinDirStat-x64.msi",
       "copyright": "Все права принадлежат WinDirStat Team. Официальный сайт: https://windirstat.net/"
@@ -730,7 +730,7 @@
       "developer": "IDRIX",
       "description": "Бесплатное программное обеспечение с открытым исходным кодом для шифрования дисков и создания зашифрованных виртуальных томов.",
       "category": "Безопасность",
-      "iconUrl": "https://en.wikipedia.org/wiki/File:VeraCrypt_Logo.svg",
+      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/VeraCrypt_Logo.svg",
       "downloadUrl": "https://sourceforge.net/projects/veracrypt/files/latest/download",
       "filename": "VeraCrypt_Setup.exe",
       "copyright": "Все права принадлежат IDRIX. Официальный сайт: https://www.veracrypt.fr/"
@@ -741,7 +741,7 @@
       "developer": "Krzysztof Kowalczyk",
       "description": "Сверхлегкая, быстрая и бесплатная программа для чтения PDF, EPUB, MOBI, FB2, DjVu и комиксов для Windows.",
       "category": "Офис",
-      "iconUrl": "https://en.wikipedia.org/wiki/File:Sumatra_PDF_logo.svg",
+      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/Sumatra_PDF_logo.svg",
       "downloadUrl": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe",
       "filename": "SumatraPDF-install.exe",
       "copyright": "Все права принадлежат Krzysztof Kowalczyk. Официальный сайт: https://www.sumatrapdfreader.org/"
@@ -785,7 +785,7 @@
       "developer": "Andrew Ziem",
       "description": "Бесплатная утилита с открытым исходным кодом для глубокой очистки системы, удаления кэша и защиты приватности.",
       "category": "Системные",
-      "iconUrl": "https://en.wikipedia.org/wiki/File:Bleachbit_logo.svg",
+      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/Bleachbit_logo.svg",
       "downloadUrl": "https://download.bleachbit.org/get/BleachBit-6.0.6-setup.exe",
       "filename": "BleachBit_setup.exe",
       "copyright": "Все права принадлежат Andrew Ziem. Официальный сайт: https://www.bleachbit.org/"
@@ -807,7 +807,7 @@
       "developer": "yt-dlp",
       "description": "Консольная утилита с открытым исходным кодом для скачивания видео и аудио с YouTube и множества других площадок.",
       "category": "Мультимедиа",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Yt-dlp_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Yt-dlp_logo.svg",
       "downloadUrl": "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe",
       "filename": "yt-dlp.exe",
       "copyright": "Все права на данное приложение принадлежат разработчикам yt-dlp. Официальный репозиторий: https://github.com/yt-dlp/yt-dlp"
@@ -818,7 +818,7 @@
       "developer": "Wireshark Foundation",
       "description": "Мощный кроссплатформенный анализатор сетевого трафика с открытым исходным кодом.",
       "category": "Безопасность",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Wireshark_icon.svg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Wireshark_icon.svg",
       "downloadUrl": "https://2.na.dl.wireshark.org/win64/Wireshark-4.6.10-x64.exe",
       "filename": "Wireshark_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Wireshark Foundation. Официальный сайт: https://www.wireshark.org/"
@@ -829,7 +829,7 @@
       "developer": "Martin Prikryl",
       "description": "Бесплатный клиент SFTP, FTP, SCP и WebDAV для безопасной передачи файлов между ПК и серверами.",
       "category": "Утилиты",
-      "iconUrl": "https://en.wikipedia.org/wiki/File:WinSCP_6_Logo.png",
+      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/WinSCP_6_Logo.png",
       "downloadUrl": "https://winscp.net/download/WinSCP-6.7.1-Setup.exe/download",
       "filename": "WinSCP_setup.exe",
       "copyright": "Все права на данное приложение принадлежат Martin Prikryl. Официальный сайт: https://winscp.net/"
@@ -840,7 +840,7 @@
       "developer": "Tim Kosse",
       "description": "Популярный кроссплатформенный FTP/FTPS/SFTP-клиент с открытым исходным кодом.",
       "category": "Утилиты",
-      "iconUrl": "https://en.wikipedia.org/wiki/File:FileZilla_logo.svg",
+      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/FileZilla_logo.svg",
       "downloadUrl": "https://download.filezilla-project.org/client/FileZilla_3.72.1_win64_sponsored2-setup.exe",
       "filename": "FileZilla_setup.exe",
       "copyright": "Все права на данное приложение принадлежат Tim Kosse. Официальный сайт: https://filezilla-project.org/"
@@ -851,7 +851,7 @@
       "developer": "Oracle",
       "description": "Бесплатная система виртуализации с открытым исходным кодом для запуска гостевых ОС на ПК.",
       "category": "Системные",
-      "iconUrl": "https://en.wikipedia.org/wiki/File:VirtualBox_2024_Logo.svg",
+      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/VirtualBox_2024_Logo.svg",
       "downloadUrl": "https://download.virtualbox.org/virtualbox/7.2.22/VirtualBox-7.2.22-175245-Win.exe",
       "filename": "VirtualBox_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Oracle. Официальный сайт: https://www.virtualbox.org/"
