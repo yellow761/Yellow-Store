@@ -800,6 +800,72 @@
       "downloadUrl": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.exe",
       "filename": "Obsidian_setup.exe",
       "copyright": "Все права принадлежат Dynalist Inc. Официальный сайт: https://obsidian.md/"
+    },
+    {
+      "name": "Downloadytdlp",
+      "text": "yt-dlp",
+      "developer": "yt-dlp",
+      "description": "Консольная утилита с открытым исходным кодом для скачивания видео и аудио с YouTube и множества других площадок.",
+      "category": "Мультимедиа",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Yt-dlp_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "downloadUrl": "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe",
+      "filename": "yt-dlp.exe",
+      "copyright": "Все права на данное приложение принадлежат разработчикам yt-dlp. Официальный репозиторий: https://github.com/yt-dlp/yt-dlp"
+    },
+    {
+      "name": "DownloadWireshark",
+      "text": "Wireshark",
+      "developer": "Wireshark Foundation",
+      "description": "Мощный кроссплатформенный анализатор сетевого трафика с открытым исходным кодом.",
+      "category": "Безопасность",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Wireshark_icon.svg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
+      "downloadUrl": "https://2.na.dl.wireshark.org/win64/Wireshark-4.6.10-x64.exe",
+      "filename": "Wireshark_installer.exe",
+      "copyright": "Все права на данное приложение принадлежат Wireshark Foundation. Официальный сайт: https://www.wireshark.org/"
+    },
+    {
+      "name": "DownloadWinSCP",
+      "text": "WinSCP",
+      "developer": "Martin Prikryl",
+      "description": "Бесплатный клиент SFTP, FTP, SCP и WebDAV для безопасной передачи файлов между ПК и серверами.",
+      "category": "Утилиты",
+      "iconUrl": "https://en.wikipedia.org/wiki/File:WinSCP_6_Logo.png",
+      "downloadUrl": "https://winscp.net/download/WinSCP-6.7.1-Setup.exe/download",
+      "filename": "WinSCP_setup.exe",
+      "copyright": "Все права на данное приложение принадлежат Martin Prikryl. Официальный сайт: https://winscp.net/"
+    },
+    {
+      "name": "DownloadFileZilla",
+      "text": "FileZilla",
+      "developer": "Tim Kosse",
+      "description": "Популярный кроссплатформенный FTP/FTPS/SFTP-клиент с открытым исходным кодом.",
+      "category": "Утилиты",
+      "iconUrl": "https://en.wikipedia.org/wiki/File:FileZilla_logo.svg",
+      "downloadUrl": "https://dl1.cdn.filezilla-project.org/client/FileZilla_3.72.1_win64-setup.exe?h=B4j6BMaj5graDiDq5nHi_g&x=1796149181",
+      "filename": "FileZilla_setup.exe",
+      "copyright": "Все права на данное приложение принадлежат Tim Kosse. Официальный сайт: https://filezilla-project.org/"
+    },
+    {
+      "name": "DownloadVirtualBox",
+      "text": "Oracle VirtualBox",
+      "developer": "Oracle",
+      "description": "Бесплатная система виртуализации с открытым исходным кодом для запуска гостевых ОС на ПК.",
+      "category": "Системные",
+      "iconUrl": "https://en.wikipedia.org/wiki/File:VirtualBox_2024_Logo.svg",
+      "downloadUrl": "https://download.virtualbox.org/virtualbox/7.2.22/Oracle_VirtualBox_Extension_Pack-7.2.22.vbox-extpack",
+      "filename": "VirtualBox_installer.exe",
+      "copyright": "Все права на данное приложение принадлежат Oracle. Официальный сайт: https://www.virtualbox.org/"
+    },
+    {
+      "name": "DownloadCPUZ",
+      "text": "CPU-Z",
+      "developer": "CPUID",
+      "description": "Компактная утилита для просмотра подробной информации о процессоре, материнской плате, памяти и частотах в реальном времени.",
+      "category": "Системные",
+      "iconUrl": "https://www.cpuid.com/medias/images/softwares/cpu-z.svg",
+      "downloadUrl": "https://download.cpuid.com/cpu-z/cpu-z_3.02-en.exe",
+      "filename": "cpuz_setup.exe",
+      "copyright": "Все права на данное приложение принадлежат CPUID. Официальный сайт: https://www.cpuid.com/"
     }
   ]
 }
