@@ -807,7 +807,7 @@
       "developer": "yt-dlp",
       "description": "Консольная утилита с открытым исходным кодом для скачивания видео и аудио с YouTube и множества других площадок.",
       "category": "Мультимедиа",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Yt-dlp_logo.svg",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Yt-dlp_logo.svg/250px-Yt-dlp_logo.svg.png",
       "downloadUrl": "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe",
       "filename": "yt-dlp.exe",
       "copyright": "Все права на данное приложение принадлежат разработчикам yt-dlp. Официальный репозиторий: https://github.com/yt-dlp/yt-dlp"
@@ -818,7 +818,7 @@
       "developer": "Wireshark Foundation",
       "description": "Мощный кроссплатформенный анализатор сетевого трафика с открытым исходным кодом.",
       "category": "Безопасность",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Wireshark_icon.svg",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Wireshark_icon_new.png/960px-Wireshark_icon_new.png",
       "downloadUrl": "https://2.na.dl.wireshark.org/win64/Wireshark-4.6.10-x64.exe",
       "filename": "Wireshark_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Wireshark Foundation. Официальный сайт: https://www.wireshark.org/"
@@ -829,7 +829,7 @@
       "developer": "Martin Prikryl",
       "description": "Бесплатный клиент SFTP, FTP, SCP и WebDAV для безопасной передачи файлов между ПК и серверами.",
       "category": "Утилиты",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/WinSCP_6_Logo.png",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/WinSCP_Logo.png?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
       "downloadUrl": "https://winscp.net/download/WinSCP-6.7.1-Setup.exe/download",
       "filename": "WinSCP_setup.exe",
       "copyright": "Все права на данное приложение принадлежат Martin Prikryl. Официальный сайт: https://winscp.net/"
@@ -840,7 +840,7 @@
       "developer": "Tim Kosse",
       "description": "Популярный кроссплатформенный FTP/FTPS/SFTP-клиент с открытым исходным кодом.",
       "category": "Утилиты",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/FileZilla_logo.svg",
+      "iconUrl": "https://filezilla-project.org/images/logo.png",
       "downloadUrl": "https://download.filezilla-project.org/client/FileZilla_3.72.1_win64_sponsored2-setup.exe",
       "filename": "FileZilla_setup.exe",
       "copyright": "Все права на данное приложение принадлежат Tim Kosse. Официальный сайт: https://filezilla-project.org/"
@@ -851,7 +851,7 @@
       "developer": "Oracle",
       "description": "Бесплатная система виртуализации с открытым исходным кодом для запуска гостевых ОС на ПК.",
       "category": "Системные",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/VirtualBox_2024_Logo.svg",
+      "iconUrl": "https://www.virtualbox.org/graphics/vbox_logo2_gradient.png",
       "downloadUrl": "https://download.virtualbox.org/virtualbox/7.2.22/VirtualBox-7.2.22-175245-Win.exe",
       "filename": "VirtualBox_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Oracle. Официальный сайт: https://www.virtualbox.org/"
@@ -862,7 +862,7 @@
       "developer": "CPUID",
       "description": "Компактная утилита для просмотра подробной информации о процессоре, материнской плате, памяти и частотах в реальном времени.",
       "category": "Системные",
-      "iconUrl": "https://www.cpuid.com/medias/images/softwares/cpu-z.svg",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/CPU-Z_Icon.svg/250px-CPU-Z_Icon.svg.png",
       "downloadUrl": "https://download.cpuid.com/cpu-z/cpu-z_3.02-en.exe",
       "filename": "cpuz_setup.exe",
       "copyright": "Все права на данное приложение принадлежат CPUID. Официальный сайт: https://www.cpuid.com/"
