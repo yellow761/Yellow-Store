@@ -7,14 +7,6 @@
       "description": "Быстрый, конфиденциальный и безопасный веб-браузер для вашего компьютера.",
       "category": "Браузеры",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/250px-Firefox_logo%2C_2019.svg.png",
-      "location": {
-        "x": 7,
-        "y": 50
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
       "downloadUrl": "https://download.mozilla.org/?product=firefox-stub&os=win&lang=ru",
       "filename": "firefox_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Mozilla Corporation. Официальный сайт: https://www.mozilla.org/firefox/"
@@ -26,14 +18,6 @@
       "description": "Программное обеспечение для записи видео и трансляций с открытым исходным кодом.",
       "category": "Утилиты",
       "iconUrl": "https://obsproject.com/assets/images/new_icon_small-r.png",
-      "location": {
-        "x": 7,
-        "y": 100
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
       "downloadUrl": "https://cdn-fastly.obsproject.com/downloads/OBS-Studio-32.0.2-Windows-x64-Installer.exe",
       "filename": "obs_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Community OBS. Официальный сайт: https://obsproject.com/"
@@ -45,14 +29,6 @@
       "description": "Современный веб-браузер, оптимизированный для Windows.",
       "category": "Браузеры",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/120px-Microsoft_Edge_logo_%282019%29.svg.png",
-      "location": {
-        "x": 7,
-        "y": 150
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
       "downloadUrl": "https://go.microsoft.com/fwlink/?linkid=2109047&Channel=Stable&language=ru&brand=M100",
       "filename": "edge_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Microsoft. Официальный сайт: https://www.microsoft.com/"
@@ -64,14 +40,6 @@
       "description": "Популярная игровая онлайн-платформа и виртуальная вселенная.",
       "category": "Игры",
       "iconUrl": "https://static.wikia.nocookie.net/logopedia/images/4/43/Roblox_Player_%282025%2C_Icon%29.svg/revision/latest?cb=20260701035704",
-      "location": {
-        "x": 7,
-        "y": 200
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
       "downloadUrl": "https://www.roblox.com/download/client?os=win",
       "filename": "roblox_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Roblox Corporation. Официальный сайт: https://www.roblox.com/"
@@ -83,14 +51,6 @@
       "description": "Полнофункциональная среда разработки для создания приложений.",
       "category": "Разработка",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Visual_Studio_Icon_2026.svg/120px-Visual_Studio_Icon_2026.svg.png",
-      "location": {
-        "x": 7,
-        "y": 250
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
       "downloadUrl": "https://visualstudio.microsoft.com/ru/thank-you-downloading-visual-studio/?sku=Community&channel=Stable&version=VS18&source=VSLandingPage&cid=2500&passive=false",
       "filename": "visualstudiocommunity_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Microsoft. Официальный сайт: https://www.microsoft.com/"
@@ -102,14 +62,6 @@
       "description": "Быстрый и безопасный мессенджер для обмена сообщениями.",
       "category": "Мессенджеры",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/250px-Telegram_2019_Logo.svg.png",
-      "location": {
-        "x": 7,
-        "y": 300
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
       "downloadUrl": "https://telegram.org/dl/desktop/win64",
       "filename": "telegramdesktop_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Telegram. Официальный сайт: https://telegram.org/"
@@ -121,14 +73,6 @@
       "description": "Приложение для текстовой и голосовой связи по всему миру.",
       "category": "Мессенджеры",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/WhatsApp_Logo_green.svg/250px-WhatsApp_Logo_green.svg.png",
-      "location": {
-        "x": 7,
-        "y": 350
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
       "downloadUrl": "https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi",
       "filename": "whatsapp_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Meta. Официальный сайт: https://www.whatsapp.com/"
@@ -140,14 +84,6 @@
       "description": "Программа для записи экрана и игрового процесса.",
       "category": "Утилиты",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Bandicam-logo-vectorial.svg/60px-Bandicam-logo-vectorial.svg.png",
-      "location": {
-        "x": 213,
-        "y": 50
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
       "downloadUrl": "https://dl.bandicam.com/bdcamsetup.exe",
       "filename": "bandicam_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Bandicam Company. Официальный сайт: https://bandicam.com/"
@@ -159,14 +95,6 @@
       "description": "Мощный инструмент для создания трехмерной графики и анимации.",
       "category": "Графика",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Blender_Logo.svg/250px-Blender_Logo.svg.png",
-      "location": {
-        "x": 213,
-        "y": 100
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
       "downloadUrl": "https://www.blender.org/download/release/Blender5.0/blender-5.0.0-windows-x64.msi/",
       "filename": "blender_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Blender Foundation. Официальный сайт: https://www.blender.org/"
@@ -178,35 +106,19 @@
       "description": "Программа для отслеживания аватаров в реальном времени.",
       "category": "Утилиты",
       "iconUrl": "https://yt3.googleusercontent.com/ytc/AIdro_mglvYe1RnpHQm_vygI1L3F5fJThSnIgRB3zY8Ap1wfrRw=s900-c-k-c0x00ffffff-no-rj",
-      "location": {
-        "x": 213,
-        "y": 150
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
-      "downloadUrl": "https://animaze.tv/download",
+      "downloadUrl": "https://www.animaze.us/allproducts",
       "filename": "animaze_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Holotech Studios. Официальный сайт: https://animaze.us/"
     },
     {
       "name": "Downloadpython3150a2amd",
-      "text": "python-3.15.0a2",
+      "text": "Python 3.13.9",
       "developer": "Python Software Foundation",
       "description": "Интерпретатор языка программирования Python.",
       "category": "Разработка",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/250px-Python-logo-notext.svg.png",
-      "location": {
-        "x": 213,
-        "y": 250
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
-      "downloadUrl": "https://www.python.org/ftp/python/3.15.0/python-3.15.0a2-amd64.exe",
-      "filename": "python-3.15.0a2-amd64.exe",
+      "downloadUrl": "https://www.python.org/ftp/python/3.13.9/python-3.13.9-amd64.exe",
+      "filename": "python-3.13.9-amd64.exe",
       "copyright": "Все права на данное приложение принадлежат Python Software Foundation. Официальный сайт: https://www.python.org/"
     },
     {
@@ -216,15 +128,7 @@
       "description": "Популярный архиватор файлов для Windows.",
       "category": "Утилиты",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/7/74/WinRAR_Logo_and_Wordmark.png/250px-WinRAR_Logo_and_Wordmark.png",
-      "location": {
-        "x": 213,
-        "y": 300
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
-      "downloadUrl": "https://www.rarlab.com/rar/winrar-x64-720b2.exe",
+      "downloadUrl": "https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-723.exe",
       "filename": "winrar.exe",
       "copyright": "Все права на данное приложение принадлежат win.rar GmbH. Официальный сайт: https://www.rarlab.com/"
     },
@@ -235,14 +139,6 @@
       "description": "Файловый архиватор с высокой степенью сжатия.",
       "category": "Утилиты",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/7ziplogo.svg/250px-7ziplogo.svg.png",
-      "location": {
-        "x": 213,
-        "y": 350
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
       "downloadUrl": "https://www.7-zip.org/a/7z2501-x64.exe",
       "filename": "7zip.exe",
       "copyright": "Все права на данное приложение принадлежат Павлову Игорю Викторовичу. Официальный сайт: https://www.7-zip.org/"
@@ -254,14 +150,6 @@
       "description": "Текстовый редактор с поддержкой подсветки синтаксиса.",
       "category": "Разработка",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Notepad%2B%2B_Logo.svg/250px-Notepad%2B%2B_Logo.svg.png",
-      "location": {
-        "x": 419,
-        "y": 50
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
       "downloadUrl": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.6/npp.8.6.Installer.x64.exe",
       "filename": "notepad_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Дон Хо (Don Ho). Официальный сайт: http://notepad-plus-plus.org/"
@@ -273,14 +161,6 @@
       "description": "Фирменный лаунчер игр от Rockstar Games.",
       "category": "Игры",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Rockstar_Games_Logo.svg/250px-Rockstar_Games_Logo.svg.png",
-      "location": {
-        "x": 419,
-        "y": 100
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
       "downloadUrl": "https://gamedownloads.rockstargames.com/public/installer/Rockstar-Games-Launcher.exe",
       "filename": "rgl_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Rockstar Games. Официальный сайт: https://www.rockstargames.com/"
@@ -292,15 +172,7 @@
       "description": "Альтернативный лаунчер для Minecraft.",
       "category": "Игры",
       "iconUrl": "",
-      "location": {
-        "x": 419,
-        "y": 150
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
-      "downloadUrl": "https://dl.llaun.ch/legacy/installer",
+      "downloadUrl": "https://llaun.ch/exe",
       "filename": "legacylauncher_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Legacy Launcher. Официальный сайт: https://llaun.ch/"
     },
@@ -311,14 +183,6 @@
       "description": "Официальный лаунчер для запуска Minecraft.",
       "category": "Игры",
       "iconUrl": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/logos/Java-24px.png",
-      "location": {
-        "x": 419,
-        "y": 200
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
       "downloadUrl": "https://aka.ms/minecraftClientGameCoreWindows",
       "filename": "minecraftlauncher_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Minecraft. Официальный сайт: www.minecraft.net/"
@@ -330,14 +194,6 @@
       "description": "Быстрая и надежная программа для полного удаления приложений.",
       "category": "Утилиты",
       "iconUrl": "",
-      "location": {
-        "x": 419,
-        "y": 250
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
       "downloadUrl": "https://crystalidea.com/downloads/uninstalltool_setup.exe",
       "filename": "uninstalltool_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Crystal IDEA. Официальный сайт: https://crystalidea.com/"
@@ -349,16 +205,8 @@
       "description": "Инструмент для создания загрузочной флешки простой записью ISO-образов.",
       "category": "Системные",
       "iconUrl": "https://www.ventoy.net/static/img/ventoy.png",
-      "location": {
-        "x": 419,
-        "y": 350
-      },
-      "size": {
-        "width": 200,
-        "height": 40
-      },
-      "downloadUrl": "https://sourceforge.net/projects/ventoy/files/latest/download",
-      "filename": "ventoy_installer.exe",
+      "downloadUrl": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
+      "filename": "ventoy_installer.zip",
       "copyright": "Все права принадлежат Longpanda. Официальный сайт: https://www.ventoy.net"
     },
     {
@@ -467,7 +315,7 @@
       "description": "Легкий, быстрый и безопасный торрент-клиент с открытым исходным кодом и без встроенной рекламы.",
       "category": "Утилиты",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/New_qBittorrent_Logo.svg/120px-New_qBittorrent_Logo.svg.png",
-      "downloadUrl": "https://sourceforge.net/projects/qbittorrent/files/latest/download",
+      "downloadUrl": "https://sourceforge.net/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-5.3.0/qbittorrent_5.3.0_x64_setup.exe/download",
       "filename": "qbittorrent_setup.exe",
       "copyright": "Все права принадлежат сообществу разработчиков qBittorrent. Официальный сайт: https://qbittorrent.org"
     },
@@ -598,8 +446,8 @@
       "developer": "ByteDance",
       "description": "Популярный и простой в освоении видеоредактор с большим количеством эффектов, переходов и умных функций на базе ИИ.",
       "category": "Мультимедиа",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/Capcut-logo.svg",
-      "downloadUrl": "https://www.capcut.com/download-guidance?__download_from__=download_pc2&__position__=top",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Capcut-logo.svg",
+      "downloadUrl": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_9_2_0_3931_capcutpc_0_creatortool.exe",
       "filename": "capcut_installer.exe",
       "copyright": "Все права принадлежат ByteDance. Официальный сайт: https://capcut.com"
     },
@@ -621,7 +469,7 @@
       "description": "Классический, легкий и бесплатный менеджер паролей с открытым исходным кодом, хранящий базу данных исключительно локально в зашифрованном виде.",
       "category": "Безопасность",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/KeePass_Logo_%282016%29.svg/250px-KeePass_Logo_%282016%29.svg.png",
-      "downloadUrl": "https://sourceforge.net/projects/keepass/files/latest/download",
+      "downloadUrl": "https://sourceforge.net/projects/keepass/files/KeePass%202.x/2.62/KeePass-2.62-Setup.exe/download",
       "filename": "KeePass_setup.exe",
       "copyright": "Все права принадлежат Dominik Reichl. Официальный сайт: https://keepass.info"
     },
@@ -642,7 +490,7 @@
       "developer": "Microsoft",
       "description": "Набор системных утилит от Microsoft для продвинутых пользователей Windows, включающий умное управление окнами FancyZones, пипетку цвета и быстрое переименование файлов.",
       "category": "Утилиты",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/2020_PowerToys_Icon.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_PowerToys_Icon.svg",
       "downloadUrl": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysUserSetup-0.102.3101.0-x64.exe",
       "filename": "PowerToysSetup.exe",
       "copyright": "Все права принадлежат Microsoft. Официальный сайт: https://microsoft.com"
@@ -653,7 +501,7 @@
       "developer": "Epic Games, Inc.",
       "description": "Цифровая игровая платформа, известная регулярными бесплатными раздачами игр и являющаяся домом для Fortnite и Unreal Engine.",
       "category": "Игры",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/Epic_Games_Store_logo_2023_vertical_black.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Epic_Games_Store_logo_2023_vertical_black.svg",
       "downloadUrl": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.exe",
       "filename": "EpicGamesLauncherInstaller.exe",
       "copyright": "Все права принадлежат Epic Games, Inc. Официальный сайт: https://epicgames.com"
@@ -664,7 +512,7 @@
       "developer": "Software Freedom Conservancy",
       "description": "Распределенная система управления версиями для отслеживания изменений в исходном коде при разработке программного обеспечения.",
       "category": "Разработка",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/Git-logo-2012.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Git-logo-2012.svg",
       "downloadUrl": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/Git-2.56.1-64-bit.exe",
       "filename": "git_installer.exe",
       "copyright": "Все права принадлежат Software Freedom Conservancy. Официальный сайт: https://git-scm.com/"
@@ -675,8 +523,8 @@
       "developer": "Bitwarden Inc.",
       "description": "Надежный и бесплатный кроссплатформенный менеджер паролей с открытым исходным кодом и облачной синхронизацией.",
       "category": "Безопасность",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/Bitwarden_logo.svg",
-      "downloadUrl": "https://bitwarden.com/download/?app=desktop&platform=windows&variant=exe",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bitwarden_logo.svg",
+      "downloadUrl": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.10.4/Bitwarden-Installer-2026.10.4.exe",
       "filename": "Bitwarden-Installer.exe",
       "copyright": "Все права принадлежат Bitwarden Inc. Официальный сайт: https://bitwarden.com/"
     },
@@ -686,7 +534,7 @@
       "developer": "ShareX Team",
       "description": "Бесплатный инструмент с открытым исходным кодом для создания скриншотов, записи экрана и быстрой загрузки файлов.",
       "category": "Утилиты",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/ShareX_Logo.png",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ShareX_Logo.png",
       "downloadUrl": "https://github.com/ShareX/ShareX/releases/download/v22.4.0/ShareX-22.4.0-setup-x64.exe",
       "filename": "ShareX-setup.exe",
       "copyright": "Все права принадлежат ShareX Team. Официальный сайт: https://getsharex.com/"
@@ -697,7 +545,7 @@
       "developer": "Notion Labs, Inc.",
       "description": "Универсальное рабочее пространство для заметок, ведения баз знаний, управления проектами и совместной работы.",
       "category": "Офис",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/Notion-logo.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Notion-logo.svg",
       "downloadUrl": "https://www.notion.com/desktop/windows/download",
       "filename": "NotionSetup.exe",
       "copyright": "Все права принадлежат Notion Labs, Inc. Официальный сайт: https://www.notion.so/"
@@ -708,7 +556,7 @@
       "developer": "KDE",
       "description": "Профессиональная бесплатная программа для цифрового рисования, создания иллюстраций и 2D-анимации с открытым исходным кодом.",
       "category": "Графика",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/Calligrakrita-base.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Calligrakrita-base.svg",
       "downloadUrl": "https://download.kde.org/stable/krita/5.3.4.1/krita-x64-5.3.4.1-setup.exe",
       "filename": "krita_setup.exe",
       "copyright": "Все права принадлежат KDE. Официальный сайт: https://krita.org/"
@@ -719,7 +567,7 @@
       "developer": "WinDirStat Team",
       "description": "Бесплатная утилита с открытым исходным кодом для наглядного анализа использования дискового пространства и очистки места.",
       "category": "Системные",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/WinDirStat_Logo_color.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/WinDirStat_Logo_color.svg",
       "downloadUrl": "https://github.com/windirstat/windirstat/releases/latest/download/WinDirStat-x64.msi",
       "filename": "WinDirStat-x64.msi",
       "copyright": "Все права принадлежат WinDirStat Team. Официальный сайт: https://windirstat.net/"
@@ -730,8 +578,8 @@
       "developer": "IDRIX",
       "description": "Бесплатное программное обеспечение с открытым исходным кодом для шифрования дисков и создания зашифрованных виртуальных томов.",
       "category": "Безопасность",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/VeraCrypt_Logo.svg",
-      "downloadUrl": "https://sourceforge.net/projects/veracrypt/files/latest/download",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/VeraCrypt_Logo.svg",
+      "downloadUrl": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt.Setup.1.26.31.exe",
       "filename": "VeraCrypt_Setup.exe",
       "copyright": "Все права принадлежат IDRIX. Официальный сайт: https://www.veracrypt.fr/"
     },
@@ -741,7 +589,7 @@
       "developer": "Krzysztof Kowalczyk",
       "description": "Сверхлегкая, быстрая и бесплатная программа для чтения PDF, EPUB, MOBI, FB2, DjVu и комиксов для Windows.",
       "category": "Офис",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/Sumatra_PDF_logo.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sumatra_PDF_logo.svg",
       "downloadUrl": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe",
       "filename": "SumatraPDF-install.exe",
       "copyright": "Все права принадлежат Krzysztof Kowalczyk. Официальный сайт: https://www.sumatrapdfreader.org/"
@@ -785,7 +633,7 @@
       "developer": "Andrew Ziem",
       "description": "Бесплатная утилита с открытым исходным кодом для глубокой очистки системы, удаления кэша и защиты приватности.",
       "category": "Системные",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/Bleachbit_logo.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bleachbit_logo.svg",
       "downloadUrl": "https://download.bleachbit.org/get/BleachBit-6.0.6-setup.exe",
       "filename": "BleachBit_setup.exe",
       "copyright": "Все права принадлежат Andrew Ziem. Официальный сайт: https://www.bleachbit.org/"
@@ -829,7 +677,7 @@
       "developer": "Martin Prikryl",
       "description": "Бесплатный клиент SFTP, FTP, SCP и WebDAV для безопасной передачи файлов между ПК и серверами.",
       "category": "Утилиты",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/WinSCP_6_Logo.png",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/WinSCP_6_Logo.png",
       "downloadUrl": "https://winscp.net/download/WinSCP-6.7.1-Setup.exe/download",
       "filename": "WinSCP_setup.exe",
       "copyright": "Все права на данное приложение принадлежат Martin Prikryl. Официальный сайт: https://winscp.net/"
@@ -840,7 +688,7 @@
       "developer": "Tim Kosse",
       "description": "Популярный кроссплатформенный FTP/FTPS/SFTP-клиент с открытым исходным кодом.",
       "category": "Утилиты",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/FileZilla_logo.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FileZilla_logo.svg",
       "downloadUrl": "https://download.filezilla-project.org/client/FileZilla_3.72.1_win64_sponsored2-setup.exe",
       "filename": "FileZilla_setup.exe",
       "copyright": "Все права на данное приложение принадлежат Tim Kosse. Официальный сайт: https://filezilla-project.org/"
@@ -851,7 +699,7 @@
       "developer": "Oracle",
       "description": "Бесплатная система виртуализации с открытым исходным кодом для запуска гостевых ОС на ПК.",
       "category": "Системные",
-      "iconUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file/VirtualBox_2024_Logo.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/VirtualBox_2024_Logo.svg",
       "downloadUrl": "https://download.virtualbox.org/virtualbox/7.2.22/VirtualBox-7.2.22-175245-Win.exe",
       "filename": "VirtualBox_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Oracle. Официальный сайт: https://www.virtualbox.org/"
