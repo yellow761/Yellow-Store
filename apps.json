@@ -215,7 +215,7 @@
       "developer": "VideoLAN",
       "description": "Универсальный медиаплеер, воспроизводящий почти любые видео и аудио форматы без установки кодеков.",
       "category": "Мультимедиа",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/VLC_Icon.svg/120px-VLC_Icon.svg.png",
+      "iconUrl": "https://commons.wikimedia.org/wiki/File:VLC_Icon.svg?uselang=ru",
       "downloadUrl": "https://mirror.accum.se/mirror/videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
       "filename": "vlc_setup.exe",
       "copyright": "Все права принадлежат VideoLAN project. Официальный сайт: https://www.videolan.org"
