@@ -193,7 +193,7 @@
       "developer": "Crystal IDEA",
       "description": "Быстрая и надежная программа для полного удаления приложений.",
       "category": "Утилиты",
-      "iconUrl": "https://brandfetch.com/crystalidea.com/icon",
+      "iconUrl": "https://icon.horse/icon/crystalidea.com",
       "downloadUrl": "https://crystalidea.com/downloads/uninstalltool_setup.exe",
       "filename": "uninstalltool_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Crystal IDEA. Официальный сайт: https://crystalidea.com/"
@@ -446,7 +446,7 @@
       "developer": "ByteDance",
       "description": "Популярный и простой в освоении видеоредактор с большим количеством эффектов, переходов и умных функций на базе ИИ.",
       "category": "Мультимедиа",
-      "iconUrl": "https://traictory.com/icons/capcut.png",
+      "iconUrl": "https://cdn.simpleicons.org/capcut/512",
       "downloadUrl": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_9_2_0_3931_capcutpc_0_creatortool.exe",
       "filename": "capcut_installer.exe",
       "copyright": "Все права принадлежат ByteDance. Официальный сайт: https://capcut.com"
@@ -523,7 +523,7 @@
       "developer": "Bitwarden Inc.",
       "description": "Надежный и бесплатный кроссплатформенный менеджер паролей с открытым исходным кодом и облачной синхронизацией.",
       "category": "Безопасность",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Bitwarden_Logo_Horizontal.png",
+      "iconUrl": "https://bitwarden.com/assets/XFr8Jd2N6Mtny6C1taPOZ/40fde861c581df03b76070df602a51a1/icon-desktop.png",
       "downloadUrl": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.10.4/Bitwarden-Installer-2026.10.4.exe",
       "filename": "Bitwarden-Installer.exe",
       "copyright": "Все права принадлежат Bitwarden Inc. Официальный сайт: https://bitwarden.com/"
@@ -534,7 +534,7 @@
       "developer": "ShareX Team",
       "description": "Бесплатный инструмент с открытым исходным кодом для создания скриншотов, записи экрана и быстрой загрузки файлов.",
       "category": "Утилиты",
-      "iconUrl": "https://getsharex.com/img/ShareX_Icon_Full.ico",
+      "iconUrl": "https://cdn.simpleicons.org/sharex/512",
       "downloadUrl": "https://github.com/ShareX/ShareX/releases/download/v22.4.0/ShareX-22.4.0-setup-x64.exe",
       "filename": "ShareX-setup.exe",
       "copyright": "Все права принадлежат ShareX Team. Официальный сайт: https://getsharex.com/"
@@ -556,7 +556,7 @@
       "developer": "KDE",
       "description": "Профессиональная бесплатная программа для цифрового рисования, создания иллюстраций и 2D-анимации с открытым исходным кодом.",
       "category": "Графика",
-      "iconUrl": "https://globelogos.com/logo/krita.png",
+      "iconUrl": "https://cdn.simpleicons.org/krita/512",
       "downloadUrl": "https://download.kde.org/stable/krita/5.3.4.1/krita-x64-5.3.4.1-setup.exe",
       "filename": "krita_setup.exe",
       "copyright": "Все права принадлежат KDE. Официальный сайт: https://krita.org/"
@@ -567,7 +567,7 @@
       "developer": "WinDirStat Team",
       "description": "Бесплатная утилита с открытым исходным кодом для наглядного анализа использования дискового пространства и очистки места.",
       "category": "Системные",
-      "iconUrl": "https://windirstat.net/images/windirstat_logo_color.png",
+      "iconUrl": "https://raw.githubusercontent.com/windirstat/windirstat/master/windirstat/logos/logo_256px.png",
       "downloadUrl": "https://github.com/windirstat/windirstat/releases/latest/download/WinDirStat-x64.msi",
       "filename": "WinDirStat-x64.msi",
       "copyright": "Все права принадлежат WinDirStat Team. Официальный сайт: https://windirstat.net/"
@@ -578,7 +578,7 @@
       "developer": "IDRIX",
       "description": "Бесплатное программное обеспечение с открытым исходным кодом для шифрования дисков и создания зашифрованных виртуальных томов.",
       "category": "Безопасность",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/VeraCrypt_Logo.svg/293px-VeraCrypt_Logo.svg.png",
+      "iconUrl": "https://cdn.simpleicons.org/veracrypt/512",
       "downloadUrl": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt.Setup.1.26.31.exe",
       "filename": "VeraCrypt_Setup.exe",
       "copyright": "Все права принадлежат IDRIX. Официальный сайт: https://www.veracrypt.fr/"
@@ -633,7 +633,7 @@
       "developer": "Andrew Ziem",
       "description": "Бесплатная утилита с открытым исходным кодом для глубокой очистки системы, удаления кэша и защиты приватности.",
       "category": "Системные",
-      "iconUrl": "https://www.bleachbit.org/sites/default/files/zen_classic_logo_0.png",
+      "iconUrl": "https://cdn.simpleicons.org/bleachbit/512",
       "downloadUrl": "https://download.bleachbit.org/get/BleachBit-6.0.6-setup.exe",
       "filename": "BleachBit_setup.exe",
       "copyright": "Все права принадлежат Andrew Ziem. Официальный сайт: https://www.bleachbit.org/"
@@ -666,7 +666,7 @@
       "developer": "Wireshark Foundation",
       "description": "Мощный кроссплатформенный анализатор сетевого трафика с открытым исходным кодом.",
       "category": "Безопасность",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Wireshark_icon_new.png",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Wireshark_icon_new.png/960px-Wireshark_icon_new.png",
       "downloadUrl": "https://2.na.dl.wireshark.org/win64/Wireshark-4.6.10-x64.exe",
       "filename": "Wireshark_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Wireshark Foundation. Официальный сайт: https://www.wireshark.org/"
