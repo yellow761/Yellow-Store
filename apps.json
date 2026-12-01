@@ -39,7 +39,7 @@
       "developer": "Roblox Corporation",
       "description": "Популярная игровая онлайн-платформа и виртуальная вселенная.",
       "category": "Игры",
-      "iconUrl": "https://static.wikia.nocookie.net/logopedia/images/4/43/Roblox_Player_%282025%2C_Icon%29.svg/revision/latest?cb=20260701035704",
+      "iconUrl": "https://static.wikia.nocookie.net/logopedia/images/4/43/Roblox_Player_%282025%2C_Icon%29.png/revision/latest?cb=20260701035704",
       "downloadUrl": "https://www.roblox.com/download/client?os=win",
       "filename": "roblox_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Roblox Corporation. Официальный сайт: https://www.roblox.com/"
@@ -96,7 +96,7 @@
       "category": "Графика",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Blender_Logo.svg/250px-Blender_Logo.svg.png",
       "downloadUrl": "https://www.blender.org/download/release/Blender5.0/blender-5.0.0-windows-x64.msi/",
-      "filename": "blender_installer.msi",
+      "filename": "blender_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Blender Foundation. Официальный сайт: https://www.blender.org/"
     },
     {
@@ -446,7 +446,7 @@
       "developer": "ByteDance",
       "description": "Популярный и простой в освоении видеоредактор с большим количеством эффектов, переходов и умных функций на базе ИИ.",
       "category": "Мультимедиа",
-      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Capcut-logo.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Capcut-logo.png",
       "downloadUrl": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_9_2_0_3931_capcutpc_0_creatortool.exe",
       "filename": "capcut_installer.exe",
       "copyright": "Все права принадлежат ByteDance. Официальный сайт: https://capcut.com"
@@ -490,7 +490,7 @@
       "developer": "Microsoft",
       "description": "Набор системных утилит от Microsoft для продвинутых пользователей Windows, включающий умное управление окнами FancyZones, пипетку цвета и быстрое переименование файлов.",
       "category": "Утилиты",
-      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_PowerToys_Icon.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_PowerToys_Icon.png",
       "downloadUrl": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysUserSetup-0.102.3101.0-x64.exe",
       "filename": "PowerToysSetup.exe",
       "copyright": "Все права принадлежат Microsoft. Официальный сайт: https://microsoft.com"
@@ -501,7 +501,7 @@
       "developer": "Epic Games, Inc.",
       "description": "Цифровая игровая платформа, известная регулярными бесплатными раздачами игр и являющаяся домом для Fortnite и Unreal Engine.",
       "category": "Игры",
-      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Epic_Games_Store_logo_2023_vertical_black.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Epic_Games_Store_logo_2023_vertical_black.png",
       "downloadUrl": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.exe",
       "filename": "EpicGamesLauncherInstaller.exe",
       "copyright": "Все права принадлежат Epic Games, Inc. Официальный сайт: https://epicgames.com"
@@ -512,7 +512,7 @@
       "developer": "Software Freedom Conservancy",
       "description": "Распределенная система управления версиями для отслеживания изменений в исходном коде при разработке программного обеспечения.",
       "category": "Разработка",
-      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Git-logo-2012.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Git-logo-2012.png",
       "downloadUrl": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/Git-2.56.1-64-bit.exe",
       "filename": "git_installer.exe",
       "copyright": "Все права принадлежат Software Freedom Conservancy. Официальный сайт: https://git-scm.com/"
@@ -523,7 +523,7 @@
       "developer": "Bitwarden Inc.",
       "description": "Надежный и бесплатный кроссплатформенный менеджер паролей с открытым исходным кодом и облачной синхронизацией.",
       "category": "Безопасность",
-      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bitwarden_logo.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bitwarden_logo.png",
       "downloadUrl": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.10.4/Bitwarden-Installer-2026.10.4.exe",
       "filename": "Bitwarden-Installer.exe",
       "copyright": "Все права принадлежат Bitwarden Inc. Официальный сайт: https://bitwarden.com/"
@@ -545,7 +545,7 @@
       "developer": "Notion Labs, Inc.",
       "description": "Универсальное рабочее пространство для заметок, ведения баз знаний, управления проектами и совместной работы.",
       "category": "Офис",
-      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Notion-logo.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Notion-logo.png",
       "downloadUrl": "https://www.notion.com/desktop/windows/download",
       "filename": "NotionSetup.exe",
       "copyright": "Все права принадлежат Notion Labs, Inc. Официальный сайт: https://www.notion.so/"
@@ -556,7 +556,7 @@
       "developer": "KDE",
       "description": "Профессиональная бесплатная программа для цифрового рисования, создания иллюстраций и 2D-анимации с открытым исходным кодом.",
       "category": "Графика",
-      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Calligrakrita-base.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Calligrakrita-base.png",
       "downloadUrl": "https://download.kde.org/stable/krita/5.3.4.1/krita-x64-5.3.4.1-setup.exe",
       "filename": "krita_setup.exe",
       "copyright": "Все права принадлежат KDE. Официальный сайт: https://krita.org/"
@@ -567,7 +567,7 @@
       "developer": "WinDirStat Team",
       "description": "Бесплатная утилита с открытым исходным кодом для наглядного анализа использования дискового пространства и очистки места.",
       "category": "Системные",
-      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/WinDirStat_Logo_color.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/WinDirStat_Logo_color.png",
       "downloadUrl": "https://github.com/windirstat/windirstat/releases/latest/download/WinDirStat-x64.msi",
       "filename": "WinDirStat-x64.msi",
       "copyright": "Все права принадлежат WinDirStat Team. Официальный сайт: https://windirstat.net/"
@@ -578,7 +578,7 @@
       "developer": "IDRIX",
       "description": "Бесплатное программное обеспечение с открытым исходным кодом для шифрования дисков и создания зашифрованных виртуальных томов.",
       "category": "Безопасность",
-      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/VeraCrypt_Logo.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/VeraCrypt_Logo.png",
       "downloadUrl": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt.Setup.1.26.31.exe",
       "filename": "VeraCrypt_Setup.exe",
       "copyright": "Все права принадлежат IDRIX. Официальный сайт: https://www.veracrypt.fr/"
@@ -589,7 +589,7 @@
       "developer": "Krzysztof Kowalczyk",
       "description": "Сверхлегкая, быстрая и бесплатная программа для чтения PDF, EPUB, MOBI, FB2, DjVu и комиксов для Windows.",
       "category": "Офис",
-      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sumatra_PDF_logo.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sumatra_PDF_logo.png",
       "downloadUrl": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe",
       "filename": "SumatraPDF-install.exe",
       "copyright": "Все права принадлежат Krzysztof Kowalczyk. Официальный сайт: https://www.sumatrapdfreader.org/"
@@ -611,7 +611,7 @@
       "developer": "VSCodium Community",
       "description": "Свободная сборка редактора кода Visual Studio Code без телеметрии и проприетарных компонентов Microsoft.",
       "category": "Разработка",
-      "iconUrl": "https://vscodium.com/img/codium_cnl.svg",
+      "iconUrl": "https://vscodium.com/img/codium_cnl.png",
       "downloadUrl": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe",
       "filename": "VSCodiumSetup.exe",
       "copyright": "Все права принадлежат VSCodium Community. Официальный сайт: https://vscodium.com/"
@@ -633,7 +633,7 @@
       "developer": "Andrew Ziem",
       "description": "Бесплатная утилита с открытым исходным кодом для глубокой очистки системы, удаления кэша и защиты приватности.",
       "category": "Системные",
-      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bleachbit_logo.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bleachbit_logo.png",
       "downloadUrl": "https://download.bleachbit.org/get/BleachBit-6.0.6-setup.exe",
       "filename": "BleachBit_setup.exe",
       "copyright": "Все права принадлежат Andrew Ziem. Официальный сайт: https://www.bleachbit.org/"
@@ -655,7 +655,7 @@
       "developer": "yt-dlp",
       "description": "Консольная утилита с открытым исходным кодом для скачивания видео и аудио с YouTube и множества других площадок.",
       "category": "Мультимедиа",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Yt-dlp_logo.svg",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Yt-dlp_logo.svg/250px-Yt-dlp_logo.svg.png",
       "downloadUrl": "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe",
       "filename": "yt-dlp.exe",
       "copyright": "Все права на данное приложение принадлежат разработчикам yt-dlp. Официальный репозиторий: https://github.com/yt-dlp/yt-dlp"
@@ -666,7 +666,7 @@
       "developer": "Wireshark Foundation",
       "description": "Мощный кроссплатформенный анализатор сетевого трафика с открытым исходным кодом.",
       "category": "Безопасность",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Wireshark_icon.svg",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Wireshark_icon.svg/120px-Wireshark_icon.svg.png",
       "downloadUrl": "https://2.na.dl.wireshark.org/win64/Wireshark-4.6.10-x64.exe",
       "filename": "Wireshark_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Wireshark Foundation. Официальный сайт: https://www.wireshark.org/"
@@ -688,7 +688,7 @@
       "developer": "Tim Kosse",
       "description": "Популярный кроссплатформенный FTP/FTPS/SFTP-клиент с открытым исходным кодом.",
       "category": "Утилиты",
-      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FileZilla_logo.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FileZilla_logo.png",
       "downloadUrl": "https://download.filezilla-project.org/client/FileZilla_3.72.1_win64_sponsored2-setup.exe",
       "filename": "FileZilla_setup.exe",
       "copyright": "Все права на данное приложение принадлежат Tim Kosse. Официальный сайт: https://filezilla-project.org/"
@@ -699,7 +699,7 @@
       "developer": "Oracle",
       "description": "Бесплатная система виртуализации с открытым исходным кодом для запуска гостевых ОС на ПК.",
       "category": "Системные",
-      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/VirtualBox_2024_Logo.svg",
+      "iconUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/VirtualBox_2024_Logo.png",
       "downloadUrl": "https://download.virtualbox.org/virtualbox/7.2.22/VirtualBox-7.2.22-175245-Win.exe",
       "filename": "VirtualBox_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Oracle. Официальный сайт: https://www.virtualbox.org/"
@@ -710,7 +710,7 @@
       "developer": "CPUID",
       "description": "Компактная утилита для просмотра подробной информации о процессоре, материнской плате, памяти и частотах в реальном времени.",
       "category": "Системные",
-      "iconUrl": "https://www.cpuid.com/medias/images/softwares/cpu-z.svg",
+      "iconUrl": "https://www.cpuid.com/medias/images/softwares/cpu-z.png",
       "downloadUrl": "https://download.cpuid.com/cpu-z/cpu-z_3.02-en.exe",
       "filename": "cpuz_setup.exe",
       "copyright": "Все права на данное приложение принадлежат CPUID. Официальный сайт: https://www.cpuid.com/"
