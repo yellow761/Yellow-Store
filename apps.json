@@ -96,7 +96,7 @@
       "category": "Графика",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Blender_Logo.svg/250px-Blender_Logo.svg.png",
       "downloadUrl": "https://www.blender.org/download/release/Blender5.0/blender-5.0.0-windows-x64.msi/",
-      "filename": "blender_installer.exe",
+      "filename": "blender_installer.msi",
       "copyright": "Все права на данное приложение принадлежат Blender Foundation. Официальный сайт: https://www.blender.org/"
     },
     {
