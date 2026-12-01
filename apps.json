@@ -841,7 +841,7 @@
       "description": "Популярный кроссплатформенный FTP/FTPS/SFTP-клиент с открытым исходным кодом.",
       "category": "Утилиты",
       "iconUrl": "https://en.wikipedia.org/wiki/File:FileZilla_logo.svg",
-      "downloadUrl": "https://dl1.cdn.filezilla-project.org/client/FileZilla_3.72.1_win64-setup.exe?h=B4j6BMaj5graDiDq5nHi_g&x=1796149181",
+      "downloadUrl": "https://download.filezilla-project.org/client/FileZilla_3.72.1_win64_sponsored2-setup.exe",
       "filename": "FileZilla_setup.exe",
       "copyright": "Все права на данное приложение принадлежат Tim Kosse. Официальный сайт: https://filezilla-project.org/"
     },
@@ -852,7 +852,7 @@
       "description": "Бесплатная система виртуализации с открытым исходным кодом для запуска гостевых ОС на ПК.",
       "category": "Системные",
       "iconUrl": "https://en.wikipedia.org/wiki/File:VirtualBox_2024_Logo.svg",
-      "downloadUrl": "https://download.virtualbox.org/virtualbox/7.2.22/Oracle_VirtualBox_Extension_Pack-7.2.22.vbox-extpack",
+      "downloadUrl": "https://download.virtualbox.org/virtualbox/7.2.22/VirtualBox-7.2.22-175245-Win.exe",
       "filename": "VirtualBox_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Oracle. Официальный сайт: https://www.virtualbox.org/"
     },
