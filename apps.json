@@ -193,7 +193,7 @@
       "developer": "Crystal IDEA",
       "description": "Быстрая и надежная программа для полного удаления приложений.",
       "category": "Утилиты",
-      "iconUrl": "",
+      "iconUrl": "https://brandfetch.com/crystalidea.com/icon",
       "downloadUrl": "https://crystalidea.com/downloads/uninstalltool_setup.exe",
       "filename": "uninstalltool_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Crystal IDEA. Официальный сайт: https://crystalidea.com/"
@@ -446,7 +446,7 @@
       "developer": "ByteDance",
       "description": "Популярный и простой в освоении видеоредактор с большим количеством эффектов, переходов и умных функций на базе ИИ.",
       "category": "Мультимедиа",
-      "iconUrl": "https://www.icosix.com/icons/capcut-icon.png",
+      "iconUrl": "https://traictory.com/icons/capcut.png",
       "downloadUrl": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_9_2_0_3931_capcutpc_0_creatortool.exe",
       "filename": "capcut_installer.exe",
       "copyright": "Все права принадлежат ByteDance. Официальный сайт: https://capcut.com"
@@ -490,7 +490,7 @@
       "developer": "Microsoft",
       "description": "Набор системных утилит от Microsoft для продвинутых пользователей Windows, включающий умное управление окнами FancyZones, пипетку цвета и быстрое переименование файлов.",
       "category": "Утилиты",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Microsoft_PowerToys-Logo_PowerToys_Run.png/192px-Microsoft_PowerToys-Logo_PowerToys_Run.png",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Microsoft_PowerToys-Logo_PowerToys_Run.png",
       "downloadUrl": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysUserSetup-0.102.3101.0-x64.exe",
       "filename": "PowerToysSetup.exe",
       "copyright": "Все права принадлежат Microsoft. Официальный сайт: https://microsoft.com"
@@ -501,7 +501,7 @@
       "developer": "Epic Games, Inc.",
       "description": "Цифровая игровая платформа, известная регулярными бесплатными раздачами игр и являющаяся домом для Fortnite и Unreal Engine.",
       "category": "Игры",
-      "iconUrl": "https://developer.valvesoftware.com/w/images/thumb/0/0e/Icon-epicgames.png/1024px-Icon-epicgames.png",
+      "iconUrl": "https://developer.valvesoftware.com/w/images/3/3d/Icon-epicgames.png",
       "downloadUrl": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.exe",
       "filename": "EpicGamesLauncherInstaller.exe",
       "copyright": "Все права принадлежат Epic Games, Inc. Официальный сайт: https://epicgames.com"
@@ -512,7 +512,7 @@
       "developer": "Software Freedom Conservancy",
       "description": "Распределенная система управления версиями для отслеживания изменений в исходном коде при разработке программного обеспечения.",
       "category": "Разработка",
-      "iconUrl": "https://en.opensuse.org/images/0/0d/Git-logo.png",
+      "iconUrl": "https://en.opensuse.org/images/4/49/Git-logo.png",
       "downloadUrl": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/Git-2.56.1-64-bit.exe",
       "filename": "git_installer.exe",
       "copyright": "Все права принадлежат Software Freedom Conservancy. Официальный сайт: https://git-scm.com/"
@@ -523,7 +523,7 @@
       "developer": "Bitwarden Inc.",
       "description": "Надежный и бесплатный кроссплатформенный менеджер паролей с открытым исходным кодом и облачной синхронизацией.",
       "category": "Безопасность",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Bitwarden_Logo_Horizontal.png/960px-Bitwarden_Logo_Horizontal.png",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Bitwarden_Logo_Horizontal.png",
       "downloadUrl": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.10.4/Bitwarden-Installer-2026.10.4.exe",
       "filename": "Bitwarden-Installer.exe",
       "copyright": "Все права принадлежат Bitwarden Inc. Официальный сайт: https://bitwarden.com/"
@@ -534,7 +534,7 @@
       "developer": "ShareX Team",
       "description": "Бесплатный инструмент с открытым исходным кодом для создания скриншотов, записи экрана и быстрой загрузки файлов.",
       "category": "Утилиты",
-      "iconUrl": "https://getsharex.com/Images/logo.png",
+      "iconUrl": "https://getsharex.com/img/ShareX_Icon_Full.ico",
       "downloadUrl": "https://github.com/ShareX/ShareX/releases/download/v22.4.0/ShareX-22.4.0-setup-x64.exe",
       "filename": "ShareX-setup.exe",
       "copyright": "Все права принадлежат ShareX Team. Официальный сайт: https://getsharex.com/"
@@ -556,7 +556,7 @@
       "developer": "KDE",
       "description": "Профессиональная бесплатная программа для цифрового рисования, создания иллюстраций и 2D-анимации с открытым исходным кодом.",
       "category": "Графика",
-      "iconUrl": "https://userbase.kde.org/images.userbase/e/e3/Krita.png",
+      "iconUrl": "https://globelogos.com/logo/krita.png",
       "downloadUrl": "https://download.kde.org/stable/krita/5.3.4.1/krita-x64-5.3.4.1-setup.exe",
       "filename": "krita_setup.exe",
       "copyright": "Все права принадлежат KDE. Официальный сайт: https://krita.org/"
@@ -578,7 +578,7 @@
       "developer": "IDRIX",
       "description": "Бесплатное программное обеспечение с открытым исходным кодом для шифрования дисков и создания зашифрованных виртуальных томов.",
       "category": "Безопасность",
-      "iconUrl": "https://www.veracrypt.fr/en/images/veracrypt_logo.png",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/VeraCrypt_Logo.svg/293px-VeraCrypt_Logo.svg.png",
       "downloadUrl": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt.Setup.1.26.31.exe",
       "filename": "VeraCrypt_Setup.exe",
       "copyright": "Все права принадлежат IDRIX. Официальный сайт: https://www.veracrypt.fr/"
@@ -622,7 +622,7 @@
       "developer": "HandBrake Team",
       "description": "Бесплатный транскодер видео с открытым исходным кодом для конвертации и сжатия видеофайлов в любые форматы.",
       "category": "Мультимедиа",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/HandBrake_Icon.png/250px-HandBrake_Icon.png",
+      "iconUrl": "https://handbrake.fr/img/logo.png",
       "downloadUrl": "https://handbrake.fr/rotation.php?file=HandBrake-1.11.2-x86_64-Win_GUI.exe",
       "filename": "HandBrake_setup.exe",
       "copyright": "Все права принадлежат HandBrake Team. Официальный сайт: https://handbrake.fr/"
@@ -633,7 +633,7 @@
       "developer": "Andrew Ziem",
       "description": "Бесплатная утилита с открытым исходным кодом для глубокой очистки системы, удаления кэша и защиты приватности.",
       "category": "Системные",
-      "iconUrl": "https://www.bleachbit.org/images/bleachbit_logo.png",
+      "iconUrl": "https://www.bleachbit.org/sites/default/files/zen_classic_logo_0.png",
       "downloadUrl": "https://download.bleachbit.org/get/BleachBit-6.0.6-setup.exe",
       "filename": "BleachBit_setup.exe",
       "copyright": "Все права принадлежат Andrew Ziem. Официальный сайт: https://www.bleachbit.org/"
@@ -666,7 +666,7 @@
       "developer": "Wireshark Foundation",
       "description": "Мощный кроссплатформенный анализатор сетевого трафика с открытым исходным кодом.",
       "category": "Безопасность",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Wireshark_icon.svg/120px-Wireshark_icon.svg.png",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Wireshark_icon_new.png",
       "downloadUrl": "https://2.na.dl.wireshark.org/win64/Wireshark-4.6.10-x64.exe",
       "filename": "Wireshark_installer.exe",
       "copyright": "Все права на данное приложение принадлежат Wireshark Foundation. Официальный сайт: https://www.wireshark.org/"
